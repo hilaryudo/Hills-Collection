@@ -2,6 +2,7 @@ import React from 'react'
 import { useState, useEffect } from 'react'
 import { useParams } from 'react-router-dom'
 import Productreview from '../components/Productreview'
+import Productimages from '../components/Productimages'
 
 
 const Productdetail = () => {
@@ -47,10 +48,9 @@ const Productdetail = () => {
 
   return (
     <div className='max-w-[1200px] mx-auto p-4 text-black '>
-        <div className='grid grid-cols-2 gap-4 my-5 '>
+        <div className='grid grid-cols-2 gap-4 my-5'>
             <div>
-                <img src={product.images[0]} alt={product.title} 
-                className='w-[300px] object-cover' /> 
+                <Productimages images={product.images} />
                 <h3 className='text-2xl font-semibold my-2 text-center'>Reviews</h3>
                 <Productreview reviews={product.reviews} />
             </div>
